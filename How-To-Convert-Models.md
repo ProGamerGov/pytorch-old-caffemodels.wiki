@@ -33,12 +33,6 @@ mmtomodel -f pytorch -in bvlc_googlenet.py -iw bvlc_googlenet.h5.npy -o bvlc_goo
 
 Create a copy of `bvlc_googlenet.py `and replace all mentions of `self.__conv(2, name='...', ` with `nn.Conv2d(` and all mentions of `self.__dense(name = '...'` with `nn.Linear(`. Change "KitModel" to something else, and remove the weights parameter. Comment out any secondary loss outputs in the forward function as those seem to cause errors. 
 
-Setup and run the final conversion/setup script: https://gist.github.com/ProGamerGov/4fe325efe31b5a650c24a56151dd1952
-
-
-
-
-
 With NotePad++:
 
 Using the class model script:
@@ -63,5 +57,11 @@ Replace with: `',`
 
 Find: `        self.`
 Replace with: `'`
+
+
+
+
+Setup and run the final conversion/setup script: https://gist.github.com/ProGamerGov/4fe325efe31b5a650c24a56151dd1952
+- The model should now be usable, provided that you load it with the class that you setup.
 
 ---
