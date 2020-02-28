@@ -23,7 +23,7 @@ You will have to find your Mmdnn pip install and `allow_pickle = True` to a one 
 Like with the Mmdnn code, you will have to add `allow_pickle = True` to the `bvlc_googlenet.py` file before running the next command. You can make a copy of `bvlc_googlenet.py` called `bvlc_googlenet_class.py` to use as your class file.
 
 
-Convert the IR model to PyTorch" 
+Convert the IR model to PyTorch:
 
 ```
 mmtomodel -f pytorch -in bvlc_googlenet.py -iw bvlc_googlenet.h5.npy -o bvlc_googlenet.pth
