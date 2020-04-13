@@ -1,7 +1,7 @@
 Welcome to the pytorch-old-caffemodels wiki!
 
 
-List Of Models Converted To PyTorch:
+**List Of Models Converted To PyTorch:**
 
 * [pytorch-old-caffemodels](https://github.com/ProGamerGov/pytorch-old-caffemodels)
 
@@ -14,7 +14,7 @@ List Of Models Converted To PyTorch:
 * [VGG and other models](https://github.com/ProGamerGov/neural-dream/wiki/Models)
 
 
-List of Projects Using The Models Listed Above:
+**List of Projects Using The Models Listed Above:**
 
 * [neural-dream](https://github.com/ProGamerGov/neural-dream)
 
