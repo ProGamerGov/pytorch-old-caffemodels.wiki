@@ -16,6 +16,6 @@ List Of Models Converted To PyTorch:
 
 List of Projects Using The Models Listed Above:
 
-[neural-dream](https://github.com/ProGamerGov/neural-dream)
+* [neural-dream](https://github.com/ProGamerGov/neural-dream)
 
-[neural-style-pt](https://github.com/ProGamerGov/neural-style-pt)
+* [neural-style-pt](https://github.com/ProGamerGov/neural-style-pt)
