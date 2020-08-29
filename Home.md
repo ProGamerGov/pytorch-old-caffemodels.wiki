@@ -19,3 +19,5 @@ Welcome to the pytorch-old-caffemodels wiki!
 * [neural-dream](https://github.com/ProGamerGov/neural-dream)
 
 * [neural-style-pt](https://github.com/ProGamerGov/neural-style-pt)
+
+* [dream-creator (with a restructured version BVLC GoogleNet)](https://github.com/ProGamerGov/dream-creator)
